@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيكام - أتمتة المبيعات والرد الآلي للمتاجر الإلكترونية</title>
+    <!-- استدعاء مكتبة Tailwind CSS للتصميم الاحترافي -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- استدعاء خط Cairo من جوجل ليناسب الهوية التجارية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+        .pulse-btn { animation: pulse-soft 2s infinite; }
+    </style>
+</head>
+<body class="bg-slate-900 text-white antialiased relative min-h-screen pb-20">
+
+    <!-- الهيدر / شريط التنقّل -->
+    <header class="container mx-auto px-6 py-4 flex justify-between items-center border-b border-slate-800">
+        <div class="text-2xl font-black bg-gradient-to-r flex items-center gap-2 from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+            🤖 بيكام - Bikam
+        </div>
+        <a href="https://wa.me/201040777315" target="_blank" class="bg-slate-800 hover:bg-slate-700 text-sm font-bold py-2 px-4 rounded-xl transition duration-300">
+            تواصل معنا
+        </a>
+    </header>
+
+    <!-- الجزء العلوي الأساسي (Hero Section) -->
+    <section class="container mx-auto px-6 pt-16 pb-20 text-center max-w-4xl">
+        <span class="bg-blue-500/10 text-cyan-400 text-sm font-bold px-4 py-1.5 rounded-full border border-cyan-500/20">
+            مستقبل خدمة العملاء والمبيعات بالذكاء الاصطناعي مع بيكام 🚀
+        </span>
+        <h1 class="text-4xl md:text-6xl font-black leading-tight md:leading-snug mt-6">
+            ضاعف مبيعات متجرك ورد على عملائك في <span class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">3 ثوانٍ فقط!</span>
+        </h1>
+        <p class="text-slate-400 text-lg md:text-xl mt-6 max-w-2xl mx-auto leading-relaxed">
+            بنظام ذكاء اصطناعي مخصص لمتجرك من بيكام، يرد على الرسائل والتعليقات، ويرشح المنتجات، ويقفل الأوردرات تلقائياً 24/7 بدون توقف أو تأخير.
+        </p>
+        
+        <!-- زر اتخاذ الإجراء (CTA) -->
+        <div class="mt-10">
+            <button onclick="toggleChat()" class="pulse-btn inline-block bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-900 font-black text-lg py-4 px-8 rounded-2xl shadow-lg shadow-cyan-500/20 transform hover:-translate-y-1 transition duration-300 cursor-pointer">
+                💬 جرّب الشات بوت الفعّال لبيكام الآن
+            </button>
+            <p class="text-xs text-slate-500 mt-3">اضغط على الزر لفتح تجربة حية ومباشرة لنظام الرد الذكي أسفل الشاشة</p>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات والأرقام -->
+    <section class="bg-slate-900 py-16 border-t border-slate-800/60">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-4">نتائج حقيقية يتحدث عنها لغة الأرقام</h2>
+            <p class="text-center text-slate-400 mb-12 text-sm max-w-lg mx-auto">إليك متوسط ما تحققه المتاجر الإلكترونية بعد تشغيل نظام بيكام الذكي خلال أول 30 يوماً</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <!-- الإحصائية 1 -->
+                <div class="bg-slate-800/40 p-6 rounded-2xl border border-slate-800 flex flex-col justify-center items-center">
+                    <div class="text-3xl md:text-4xl font-black text-cyan-400 mb-2">+145%</div>
+                    <div class="text-sm font-bold text-slate-200">زيادة في المبيعات</div>
+                    <p class="text-xs text-slate-500 mt-1">بسبب الرد الفوري الفتاك</p>
+                </div>
+                <!-- الإحصائية 2 -->
+                <div class="bg-slate-800/40 p-6 rounded-2xl border border-slate-800 flex flex-col justify-center items-center">
+                    <div class="text-3xl md:text-4xl font-black text-green-400 mb-2">-70%</div>
+                    <div class="text-sm font-bold text-slate-200">تقليل تكاليف الدعم</div>
+                    <p class="text-xs text-slate-500 mt-1">أتمتة كاملة للأسئلة الشائعة</p>
+                </div>
+                <!-- الإحصائية 3 -->
+                <div class="bg-slate-800/40 p-6 rounded-2xl border border-slate-800 flex flex-col justify-center items-center">
+                    <div class="text-3xl md:text-4xl font-black text-blue-400 mb-2">3 ثوانٍ</div>
+                    <div class="text-sm font-bold text-slate-200">سرعة الاستجابة</div>
+                    <p class="text-xs text-slate-500 mt-1">أسرع من أي موظف بشري</p>
+                </div>
+                <!-- الإحصائية 4 -->
+                <div class="bg-slate-800/40 p-6 rounded-2xl border border-slate-800 flex flex-col justify-center items-center">
+                    <div class="text-3xl md:text-4xl font-black text-purple-400 mb-2">+35%</div>
+                    <div class="text-sm font-bold text-slate-200">متوسط قيمة الطلب</div>
+                    <p class="text-xs text-slate-500 mt-1">عبر اقتراحات الـ Upselling</p>
+                </div>
+            </div>
+
+            <!-- صور إحصائيات توضيحية -->
+            <div class="mt-12 grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+                    <div class="text-xs font-bold text-slate-400 mb-3 flex items-center gap-2">
+                        <span>📊 نمو المبيعات الشهرية بعد الربط</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Sales Growth Chart" class="rounded-xl w-full h-48 object-cover opacity-85">
+                </div>
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+                    <div class="text-xs font-bold text-slate-400 mb-3 flex items-center gap-2">
+                        <span>📈 أداء أتمتة المحادثات ونسبة نجاح الإغلاق</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Conversations Analytics" class="rounded-xl w-full h-48 object-cover opacity-85">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الفوائد والمميزات -->
+    <section class="bg-slate-950 py-20 border-t border-slate-800">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <h2 class="text-3xl font-bold text-center mb-12">لماذا تحتاج متاجر اليوم إلى بيكام؟</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- الميزة الأولى -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800/80">
+                    <div class="text-3xl mb-4">⚡</div>
+                    <h3 class="text-xl font-bold mb-2">صفر ثانية انتظار</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">العميل يشتري في لحظة حماسه. البوت يرد فوراً على السعر والمقاسات ويغلق الصفقة قبل أن يغير العميل رأيه.</p>
+                </div>
+                <!-- الميزة الثانية -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800/80">
+                    <div class="text-3xl mb-4">💰</div>
+                    <h3 class="text-xl font-bold mb-2">زيادة المبيعات (Upselling)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">البوت لا يكتفي بالرد, بل يقترح منتجات مكملة ذكية بناءً على اختيار العميل ليزيد من متوسط قيمة الطلب.</p>
+                </div>
+                <!-- الميزة الثالثة -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800/80">
+                    <div class="text-3xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold mb-2">ربط وأتمتة كاملة</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">يرتبط البوت تلقائياً بـ Google Sheets، ومواقع الشحن، وأنظمة المتاجر (سلة، زد، شوبيفاي) لتسجيل البيانات فوراً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم باقات الأسعار -->
+    <section class="container mx-auto px-6 py-20 max-w-6xl border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-center mb-4">خطط وأسعار مرنة تناسب حجم متجرك</h2>
+        <p class="text-center text-slate-400 mb-16 text-sm">اختر الباقة المناسبة لمتجرك وابدأ في أتمتة مبيعاتك اليوم</p>
+        
+        <div class="grid md:grid-cols-3 gap-8 items-start">
+            
+            <!-- الباقة الأولى: الأساسية -->
+            <div class="bg-slate-800/30 p-8 rounded-3xl border border-slate-800 flex flex-col h-full hover:border-slate-700 transition duration-300">
+                <h3 class="text-xl font-bold text-slate-300">الباقة الأساسية</h3>
+                <p class="text-xs text-slate-500 mt-2">مناسبة للمتاجر المبتدئة على السوشيال ميديا</p>
+                <div class="my-6">
+                    <span class="text-4xl font-black text-white">$49</span>
+                    <span class="text-slate-500 text-sm"> / للتأسيس مرة واحدة</span>
+                </div>
+                <p class="text-xs text-cyan-400 mb-6">+ اشتراك شهري بسيط للصيانة</p>
+                
+                <ul class="space-y-4 text-sm text-slate-400 mb-8 flex-grow">
+                    <li class="flex items-center gap-2">🟢 ربط منصة واحدة (فيسبوك أو إنستجرام)</li>
+                    <li class="flex items-center gap-2">🟢 الرد التلقائي على التعليقات والرسائل</li>
+                    <li class="flex items-center gap-2">🟢 الإجابة على الأسئلة المتكررة (الأسعار والشحن)</li>
+                    <li class="flex items-center gap-2">🟢 تحويل المحادثة لموظف بشري عند الحاجة</li>
+                    <li class="text-slate-600 line-through">⚫ ربط وتساب API الرسمي</li>
+                    <li class="text-slate-600 line-through">⚫ ربط تلقائي مع سيستم الشحن أو الموقع</li>
+                </ul>
+                
+                <a href="https://wa.me/201040777315?text=أريد%20الاشتراك%20في%20الباقة%20الأساسية%20من%20بيكام" target="_blank" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-4 rounded-xl transition duration-300">
+                    ابدأ الآن
+                </a>
+            </div>
+
+            <!-- الباقة الثانية: المتقدمة (الأكثر طلباً) -->
+            <div class="bg-gradient-to-b from-slate-800/80 to-slate-900/80 p-8 rounded-3xl border-2 border-cyan-500/50 flex flex-col h-full shadow-xl shadow-cyan-500/5 transform md:-translate-y-4 relative">
+                <span class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-cyan-500 text-slate-950 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
+                    الأكثر طلباً 🔥
+                </span>
+                <h3 class="text-xl font-bold text-cyan-400 mt-2">الباقة المتقدمة (واتساب)</h3>
+                <p class="text-xs text-slate-400 mt-2">الحل الأمثل لأغلب المتاجر الإلكترونية</p>
+                <div class="my-6">
+                    <span class="text-4xl font-black text-white">$99</span>
+                    <span class="text-slate-500 text-sm"> / للتأسيس مرة واحدة</span>
+                </div>
+                <p class="text-xs text-cyan-400 mb-6">+ اشتراك شهري شامل السيرفر والدعم</p>
+                
+                <ul class="space-y-4 text-sm text-slate-300 mb-8 flex-grow">
+                    <li class="flex items-center gap-2">🟢 ربط واتساب الرسمي API (بدون حظر)</li>
+                    <li class="flex items-center gap-2">🟢 رد فوري على رسائل الواتساب 24/7</li>
+                    <li class="flex items-center gap-2">🟢 بناء منيو تفاعلي لعرض المنتجات والأقسام</li>
+                    <li class="flex items-center gap-2">🟢 تجميع بيانات العملاء في Google Sheets تلقائياً</li>
+                    <li class="flex items-center gap-2">🟢 دعم كامل للهجات العامية</li>
+                    <li class="text-slate-500 line-through">⚫ ذكاء اصطناعي متطور لفهم العميل بدون سيناريو</li>
+                </ul>
+                
+                <a href="https://wa.me/201040777315?text=أريد%20الاشتراك%20في%20الباقة%20المتقدمة%20من%20بيكام" target="_blank" class="block text-center bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-900 font-black py-3 px-4 rounded-xl transition duration-300 shadow-md">
+                    اطلب الباقة الآن
+                </a>
+            </div>
+
+            <!-- الباقة الثالثة: الاحترافية -->
+            <div class="bg-slate-800/30 p-8 rounded-3xl border border-slate-800 flex flex-col h-full hover:border-slate-700 transition duration-300">
+                <h3 class="text-xl font-bold text-slate-300">الباقة الاحترافية AI</h3>
+                <p class="text-xs text-slate-500 mt-2">للمتاجر الكبيرة التي تبحث عن أتمتة كاملة</p>
+                <div class="my-6">
+                    <span class="text-4xl font-black text-white">$199</span>
+                    <span class="text-slate-500 text-sm"> / للتأسيس مرة واحدة</span>
+                </div>
+                <p class="text-xs text-cyan-400 mb-6">+ اشتراك شهري حسب الاستهلاك</p>
+                
+                <ul class="space-y-4 text-sm text-slate-400 mb-8 flex-grow">
+                    <li class="flex items-center gap-2">🟢 ربط جميع القنوات (واتساب + إنستجرام + فيسبوك)</li>
+                    <li class="flex items-center gap-2">🟢 بوت مدعوم بالذكاء الاصطناعي (ChatGPT / Claude)</li>
+                    <li class="flex items-center gap-2">🟢 فهم كلام العميل الحر والرد كأنه موظف مبيعات حقيقي</li>
+                    <li class="flex items-center gap-2">🟢 ربط مباشر مع موقعك (سلة، زد، شوبيفاي)</li>
+                    <li class="flex items-center gap-2">🟢 تحديث تلقائي للمخزون وحالة الشحن للعميل</li>
+                    <li class="flex items-center gap-2">🟢 دعم فني ذو أولوية 24/7</li>
+                </ul>
+                
+                <a href="https://wa.me/201040777315?text=أريد%20الاشتراك%20في%20الباقة%20الاحترافية%20من%20بيكام" target="_blank" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-4 rounded-xl transition duration-300">
+                    تواصل للتفاصيل
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة (FAQ) -->
+    <section class="container mx-auto px-6 py-20 max-w-3xl border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-center mb-4">أسئلة شائعة من أصحاب المتاجر</h2>
+        <p class="text-center text-slate-400 mb-12 text-sm">كل ما تود معرفته عن نظام الرد الآلي والمبيعات الذكي</p>
+        
+        <div class="space-y-4">
+            <div class="bg-slate-800/40 p-6 rounded-xl border border-slate-800/80 hover:border-slate-700 transition duration-300">
+                <h3 class="font-bold text-lg text-cyan-400 mb-2">هل يعمل البوت على واتساب الرسمي?</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">نعم، نقوم في بيكام بربط البوت عبر الـ API الرسمي لواتساب (WhatsApp Business API) لضمان حماية أرقامك ومنع الحظر تماماً.</p>
+            </div>
+            <div class="bg-slate-800/40 p-6 rounded-xl border border-slate-800/80 hover:border-slate-700 transition duration-300">
+                <h3 class="font-bold text-lg text-cyan-400 mb-2">ماذا لو سأل العميل سؤالاً لم يتعلمه البوت بعد؟</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">في هذه الحالة، يقوم البوت بذكاء وبشكل صامت بتحويل المحادثة إلى موظف خدمة العملاء البشري مع إرسال إشعار فوري لك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- عنصر الشات بوت الفعّال (Chat Widget) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+        <!-- نافذة الشات السحرية -->
+        <div id="chatWindow" class="hidden w-[350px] sm:w-[380px] h-[480px] bg-slate-950 border border-slate-800 rounded-3xl shadow-2xl flex flex-col overflow-hidden mb-4 transition-all duration-300">
+            <!-- رأس الشات -->
+            <div class="bg-gradient-to-r from-cyan-600 to-blue-600 p-4 flex justify-between items-center shadow-md">
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">🤖</span>
+                    <div>
+                        <h4 class="font-bold text-sm text-white">مساعد بيكام الذكي</h4>
+                        <p class="text-[10px] text-cyan-200 flex items-center gap-1">🟢 متصل الآن (يرد فورا)</p>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-slate-200 hover:text-white text-xl p-1 cursor-pointer">✕</button>
+            </div>
+            
+            <!-- محتوى المحادثة -->
+            <div id="chatBody" class="flex-grow p-4 overflow-y-auto space-y-3 text-sm scrollbar-thin flex flex-col">
+                <!-- رسالة ترحيبية تلقائية من البوت -->
+                <div class="bg-slate-800/80 text-slate-100 rounded-2xl rounded-tr-none p-3 max-w-[85%] self-start shadow-sm border border-slate-700/50">
+                    أهلاً بك يا فنان! 🚀 أنا بوت تجريبي مبني بأنظمة <span class="text-cyan-400 font-bold">بيكام</span> لزيادة مبيعات المتاجر. كيف يمكنني مساعدتك اليوم؟
+                </div>
+            </div>
+
+            <!-- مؤشر جاري الكتابة (مخفي افتراضياً) -->
+            <div id="typingIndicator" class="hidden px-4 py-2 text-xs text-slate-500 self-start">
+                <span class="inline-block animate-bounce">●</span>
+                <span class="inline-block animate-bounce [animation-delay:0.2s]">●</span>
+                <span class="inline-block animate-bounce [animation-delay:0.4s]">●</span>
+                جاري الرد في 3 ثوانٍ...
+            </div>
+
+            <!-- أزرار الخيارات السريعة التفاعلية -->
+            <div id="chatOptions" class="p-3 bg-slate-900/60 border-t border-slate-800/80 space-y-2">
+                <button onclick="sendOption('كم تكلفة تصميم بوت لمتجري؟', 'تكلفة الأنظمة لدينا مرنة جداً وتبدأ من 49$ فقط كإعداد لمرة واحدة! نوفر لك أتمتة كاملة للردود والربط بـ Google Sheets وسيسيم الشحن. هل ترغب بحجز استشارة مجانية لتحديد الباقة الأنسب؟')" class="w-full text-right bg-slate-800 hover:bg-slate-700 text-xs text-cyan-400 py-2.5 px-3 rounded-xl border border-slate-700/40 transition cursor-pointer">
+                    💰 كم تكلفة تصميم بوت لمتجري؟
+                </button>
+                <button onclick="sendOption('هل يربط البوت مع سلة وزد؟', 'بالتأكيد! الباقة الاحترافية تدعم الربط المباشر مع سلة، زد، وشوبيفاي لقراءة المخزون وتحديث المقاسات والأسعار، وتحديث حالة الشحن للعملاء تلقائياً بدون تدخل بشري.')" class="w-full text-right bg-slate-800 hover:bg-slate-700 text-xs text-cyan-400 py-2.5 px-3 rounded-xl border border-slate-700/40 transition cursor-pointer">
+                    🔗 هل يربط البوت مع منصات المتاجر (سلة / زد)؟
+                </button>
+                <button onclick="redirectToWhatsapp()" class="w-full text-center bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-400 hover:to-emerald-500 text-xs text-slate-950 font-bold py-2.5 px-3 rounded-xl shadow transition cursor-pointer">
+                    📞 تحويل المحادثة لواتساب للتحدث مع الإدارة
+                </button>
+            </div>
+        </div>
+
+        <!-- زر أيقونة الشات العائم -->
+        <button onclick="toggleChat()" class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white p-4 rounded-full shadow-2xl transition transform hover:scale-110 active:scale-95 cursor-pointer flex items-center justify-center border border-cyan-400/20">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- الفوتر / التذييل -->
+    <footer class="bg-slate-950 py-8 text-center text-xs text-slate-600 border-t border-slate-900 absolute bottom-0 w-full">
+        <p>© 2026 بيكام لأتمتة المبيعات. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- سكربت التحكم وتفعيل الشات بوت -->
+    <script>
+        function toggleChat() {
+            const chatWindow = document.getElementById('chatWindow');
+            chatWindow.classList.toggle('hidden');
+            // عمل تمرير لأسفل الشات تلقائياً عند الفتح
+            const chatBody = document.getElementById('chatBody');
+            chatBody.scrollTop = chatBody.scrollHeight;
+        }
+
+        function sendOption(userQuestion, botAnswer) {
+            const chatBody = document.getElementById('chatBody');
+            const typingIndicator = document.getElementById('typingIndicator');
+            
+            // 1. إضافة سؤال المستخدم في المحادثة بجانب اليسار
+            const userMsg = document.createElement('div');
+            userMsg.className = "bg-cyan-600 text-white rounded-2xl rounded-tl-none p-3 max-w-[85%] self-end shadow-sm align-left";
+            userMsg.innerText = userQuestion;
+            chatBody.appendChild(userMsg);
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            // 2. تفعيل مؤشر جاري الكتابة لمحاكاة الـ 3 ثوانٍ الفورية لبيكام
+            typingIndicator.classList.remove('hidden');
+            chatBody.scrollTop = chatBody.scrollHeight;
+
+            // تعطيل أزرار الخيارات مؤقتاً أثناء الكتابة لضمان واقعية التجربة
+            document.getElementById('chatOptions').style.pointerEvents = "none";
+
+            setTimeout(() => {
+                // 3. إخفاء مؤشر الكتابة وإضافة رد البوت الذكي
+                typingIndicator.classList.add('hidden');
+                
+                const botMsg = document.createElement('div');
+                botMsg.className = "bg-slate-800/80 text-slate-100 rounded-2xl rounded-tr-none p-3 max-w-[85%] self-start shadow-sm border border-slate-700/50";
+                botMsg.innerHTML = botAnswer;
+                
+                chatBody.appendChild(botMsg);
+                chatBody.scrollTop = chatBody.scrollHeight;
+                
+                // إعادة تفعيل الخيارات
+                document.getElementById('chatOptions').style.pointerEvents = "auto";
+            }, 1200); // محاكاة رد في غضون ثانية ونصف لتجربة مستخدم سريعة وممتازة
+        }
+
+        function redirectToWhatsapp() {
+            window.open("https://wa.me/201040777315?text=مرحباً، جربت الشات بوت التفاعلي على الموقع وأريد تفاصيل مخصصة لمتجري", "_blank");
+        }
+    </script>
+
+</body>
+</html>
